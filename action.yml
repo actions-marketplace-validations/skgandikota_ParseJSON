@@ -1,4 +1,4 @@
-name: 'ParseJSON'
+name: 'JSON Path Extract'
 description: 'Parse a JSON string and extract values using dot notation paths. Chain after any action that outputs JSON.'
 branding:
   icon: 'filter'
