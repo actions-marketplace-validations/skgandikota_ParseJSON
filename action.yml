@@ -1,0 +1,38 @@
+name: 'ParseJSON'
+description: 'Parse a JSON string and extract values using dot notation paths. Chain after any action that outputs JSON.'
+branding:
+  icon: 'filter'
+  color: 'blue'
+
+inputs:
+  json:
+    description: 'The JSON string to parse.'
+    required: true
+
+  path:
+    description: 'Dot notation path to extract a value (e.g. "user.name", "items[0].id", "data.tags[1]").'
+    required: false
+    default: ''
+
+  paths:
+    description: 'JSON object mapping output names to dot notation paths (e.g. {"name": "user.name", "id": "user.id"}).'
+    required: false
+    default: '{}'
+
+outputs:
+  value:
+    description: 'The extracted value from the "path" input. Returns JSON string for objects/arrays, raw value for primitives.'
+  values:
+    description: 'JSON object with all extracted values from the "paths" input.'
+  keys:
+    description: 'Comma-separated list of top-level keys in the parsed JSON.'
+  length:
+    description: 'Length of the root element if it is an array, or number of top-level keys if object.'
+  is_array:
+    description: 'Whether the root JSON element is an array (true/false).'
+  is_object:
+    description: 'Whether the root JSON element is an object (true/false).'
+
+runs:
+  using: 'node20'
+  main: 'index.js'

@@ -1,0 +1,23 @@
+{
+  "name": "parsejson",
+  "version": "1.0.0",
+  "description": "GitHub Action to parse JSON and extract values using dot notation paths",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/skgandikota/ParseJSON.git"
+  },
+  "keywords": ["github-action", "json", "parse", "extract", "jq"],
+  "author": "Saikoushik Gandikota",
+  "license": "MIT",
+  "bugs": {
+    "url": "https://github.com/skgandikota/ParseJSON/issues"
+  },
+  "homepage": "https://github.com/skgandikota/ParseJSON#readme",
+  "dependencies": {
+    "@actions/core": "^3.0.0"
+  }
+}
